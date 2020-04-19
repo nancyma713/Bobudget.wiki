@@ -6,3 +6,27 @@
 | **Wednesday 4/22** | TBD | TBD | TBD | TBD |
 | **Thursday 4/23** | TBD | TBD | TBD | TBD |
 | **Friday 4/24** | TBD | TBD | TBD | TBD |
+
+## TENTATIVE SCHEDULE:
+
+### Monday 4/20
+- Set up user auth: signup, login, logout, demo user
+- Set up models
+- Investigate Google Maps API and weather API 
+
+### Tuesday 4/21
+- Monthly budget logic
+- Boba items
+- Set up dashboard
+
+### Wednesday 4/22
+- Widget creations: map, weather, favorites
+- Seed data
+
+### Thursday 4/23
+- Boba rating system
+
+### Friday 4/24
+- Complete Production README.md
+- Finalize designs and CSS
+- Test and debug
