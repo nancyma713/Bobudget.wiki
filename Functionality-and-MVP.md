@@ -3,8 +3,8 @@
 - User Auth: Signup/Login/Logout
   - Email/Password/Location/Budget
 + `Users` can input a `Monthly Budget` for the month and track each `Boba Item` purchase they make
-> Has a `Monthly Budget`
-> Has a `Dashboard`
+> - Has a `Monthly Budget`
+> - Has a `Dashboard`
 
 **Monthly Budget**
 - Budget: Monthly budget set by user on signup. 
