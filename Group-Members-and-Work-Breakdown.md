@@ -1,7 +1,7 @@
 | Members: | David Hong | Jun (Scott) Lee| Kara Liu | Nancy Ma |
 | :--- | :---| :--- | :--- | :---|
-| _Role_ | _Back-End/Flex_ | _Back-End_ | _Front-end_ | _Team Lead_ |
-| **Monday 4/20** | TBD | TBD | TBD | TBD |
+| _Role_ | _Back-End/Flex_ | _Back-End_ | _Front-End_ | _Team Lead_ |
+| **Monday 4/20** | Backend user auth, API research | Backend user auth, models | Frontend setup | Frontend setup, API research |
 | **Tuesday 4/21** | TBD | TBD | TBD | TBD |
 | **Wednesday 4/22** | TBD | TBD | TBD | TBD |
 | **Thursday 4/23** | TBD | TBD | TBD | TBD |
