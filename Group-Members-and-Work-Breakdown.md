@@ -1,6 +1,6 @@
 | Members: | David Hong | Jun (Scott) Lee| Kara Liu | Nancy Ma |
 | :--- | :---| :--- | :--- | :---|
-| _Role_ | _Back-End_ | _Back-End_ | _Front-end_ | _Team Lead_ |
+| _Role_ | _Back-End/Flex_ | _Back-End_ | _Front-end_ | _Team Lead_ |
 | **Monday 4/20** | TBD | TBD | TBD | TBD |
 | **Tuesday 4/21** | TBD | TBD | TBD | TBD |
 | **Wednesday 4/22** | TBD | TBD | TBD | TBD |
