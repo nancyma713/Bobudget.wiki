@@ -2,7 +2,7 @@
 | :--- | :---| :--- | :--- | :---|
 | _Role_ | _Back-End/Flex_ | _Back-End_ | _Front-End_ | _Team Lead_ |
 | **Monday 4/20** | Backend user auth, API research | Backend user auth, models | Frontend setup | Frontend setup, API research |
-| **Tuesday 4/21** | TBD | TBD | TBD | TBD |
+| **Tuesday 4/21** | Finishing up models | Finishing up models | Set up dashboard, Style | Set up dashboard |
 | **Wednesday 4/22** | TBD | TBD | TBD | TBD |
 | **Thursday 4/23** | TBD | TBD | TBD | TBD |
 | **Friday 4/24** | TBD | TBD | TBD | TBD |
@@ -15,7 +15,6 @@
 - Investigate Google Maps API and weather API 
 
 ### Tuesday 4/21
-- Monthly budget logic
 - Boba items
 - Set up dashboard
 
