@@ -13,17 +13,19 @@
 - Set up user auth: signup, login, logout, demo user
 - Set up models
 - Investigate Google Maps API and weather API 
+- Seed data
 
 ### Tuesday 4/21
 - Boba items
 - Set up dashboard
 
 ### Wednesday 4/22
-- Widget creations: map, weather, favorites
-- Seed data
+- Widget creations: weather, favorites, budgets
+- Search page for bobas + link to location
 
 ### Thursday 4/23
 - Boba rating system
+- Finalizing code
 
 ### Friday 4/24
 - Complete Production README.md
