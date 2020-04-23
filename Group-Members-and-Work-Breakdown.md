@@ -3,8 +3,8 @@
 | _Role_ | _Back-End/Flex_ | _Back-End_ | _Front-End_ | _Team Lead_ |
 | **Monday 4/20** | Backend user auth, API research | Backend user auth, models | Frontend setup | Frontend setup, API research |
 | **Tuesday 4/21** | Finishing up models | Finishing up models | Set up dashboard, Style | Set up dashboard |
-| **Wednesday 4/22** | TBD | TBD | TBD | TBD |
-| **Thursday 4/23** | TBD | TBD | TBD | TBD |
+| **Wednesday 4/22** | Google Maps work | Search functionality | Dashboard budgeting | Purchase history |
+| **Thursday 4/23** | Google Maps, Seeding | Google Maps, Seeding | Completing budget | Completing budget |
 | **Friday 4/24** | TBD | TBD | TBD | TBD |
 
 ## TENTATIVE SCHEDULE:
@@ -25,6 +25,7 @@
 
 ### Thursday 4/23
 - Boba rating system
+- More seeding
 - Finalizing code
 
 ### Friday 4/24
